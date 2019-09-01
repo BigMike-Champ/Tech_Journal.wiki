@@ -10,4 +10,5 @@
 
 * [[Network Interface]]
 * [[OpnSense]]
-* 
+* [[Windows Administration]]
+* [[Linux Administration]]
