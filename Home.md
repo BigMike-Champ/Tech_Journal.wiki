@@ -11,4 +11,5 @@
 * [[Network Interface]]
 * [[OpnSense]]
 * [[Windows Administration]]
+* [[DHCP]]
 * [[Linux Administration]]
