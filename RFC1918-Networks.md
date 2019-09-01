@@ -1,0 +1,1 @@
+This stands for Request for Comment 1918, “Address Allocation for Private Internets,” is the Internet Engineering Task Force (IETF) memorandum on methods of assigning of private IP addresses on TCP/IP networks.
