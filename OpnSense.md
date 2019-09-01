@@ -1,2 +1,2 @@
 [Website](https://opnsense.org/)
-OpnSense is an Open Source Firewall that we are using to gain experience with the 
+OpnSense is an Open Source Firewall that we are using to gain experience with the administration and security side of this environment. This means that we are going to change rules and addresses that the internal windows machine is able to use and connect to in order to be able to get out of the environment in order to complete the transmissions they are attempting to complete. 
