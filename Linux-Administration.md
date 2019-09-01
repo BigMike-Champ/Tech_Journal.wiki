@@ -1,0 +1,1 @@
+Linux administration is reliant upon the users understanding of the Linux command line and the ability to use commands to set up the system as well as maintain the system. This done by changing hostnames, privileges, and maneuvering around the system in order to really diagnose any issues that exist. 
