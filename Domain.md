@@ -1,0 +1,1 @@
+Domain names are used to identify one or more IP addresses. For example, the domain name microsoft.com represents about a dozen IP addresses. 
