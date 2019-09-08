@@ -1,0 +1,1 @@
+How a Domain Name is Translated to an IP Address. At Catchpoint, we believe that fast DNS (Domain Name System) is just as important as fast content. DNS is what translates your familiar domain name (www.google.com) into an IP address your browser can use (173.194.33.174
