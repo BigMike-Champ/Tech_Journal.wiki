@@ -12,3 +12,4 @@
 * [[OpnSense]]
 * [[DHCP]]
 * [[rfc1918 networks]]
+* [[DNS]]
