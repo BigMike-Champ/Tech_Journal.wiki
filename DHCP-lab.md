@@ -2,7 +2,7 @@ In this lab, we set up a [[DHCP]] box in VSphere using the CentOS Linux distribu
 
 
 Topics:
-[[SSH]]
-[[DHCP]]
-[[Static Ip address]]
-[[Linux Directory]]
+* [[SSH]]
+* [[DHCP]]
+* [[Static Ip address]]
+* [[Linux Directory]]
