@@ -1,1 +1,3 @@
 For this exam, I am going to prepare by re-reading through all my labs and making a sort of how-to guide on how we set up the system. I will put in this guide steps for each part and when the best time in each task might be to switch to the next or I have to set something up a certain way. I also am going to work on using the command lines and interfaces faster then previously so I can be more comfortable with them. I also am going to review all the questions we answered and make sure I understand all the actions that I may have to do and all the concepts that were taught by the labs and assignments.
+
+* [[Quiz Guide]]
