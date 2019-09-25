@@ -1,0 +1,1 @@
+An OU is where we put network policy objects. This is the equivalent of a Linux directory as it is how we organize things such as Users, workstations, servers and policies. We used these to organize everything and then we went and changed the settings and variables involved with the objects.
