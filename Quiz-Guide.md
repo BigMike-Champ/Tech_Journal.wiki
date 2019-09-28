@@ -1,4 +1,4 @@
-LAB 01
+# LAB 01
 To add the firewall (fw01):
 Open Actions > Edit settings > Set the adapters to the correct LAN and WAN
 Assign the first network adapter to WAN, second network adapter to LAN-yourname
@@ -14,7 +14,7 @@ WAN interface
 Select 2 to Set interface IP Address
 Select 2 again to pick the WAN interface
 no DHCP to configure WAN IPv4
-Enter an address that is described here (10.0.17.x/24) (110-170)
+Enter an address that is described here (10.0.17.154/24) (110-170)
 set upstream gateway to 10.0.17.2
 use gateway as IPv4 name server
 no IPv6 or DHCP of it, bypass IPv6 configuration
@@ -48,7 +48,7 @@ System Wizard:  Set Root Password
 Up to you.  If you set it you need to remember it.
 test… you should now be able to ping fw01 to champlain.edu through option 8
 test… workstation should also be able to ping to the internet
-LAB 02
+# LAB 02
 Server 2019 set Network adapter 1 to be LAN
 Skip the product key, windows will continue without it
 Create administrator password
@@ -92,7 +92,7 @@ Joining wks01 to the domain
 Change the hostname to wks01-yourname
 When prompted for an admin password use the one you created on ad01
 Restart wks01
-LAB 03
+# LAB 03
  In Vsphere environment, configure CentOS/dhcp01 to use LAN-yourname
 Default root password for CentOS is root/Ch@mpl@1n!19
 Configure the Network
@@ -118,7 +118,7 @@ Go to DNS Manager > DNS > ad01-yourname.yourname.local > Forward Lookup Zones > 
 add new host dhcp01-yourname, IP address 10.0.5.3, “create associated pointer (PTR) record”
 test… ping from wks01 to dhcp01-yourname
 test… SSH into yourname@dhcp01-yourname (ssh yourname@dhcp01-yourname)
-LAB 04
+# LAB 04
 SSH from ad01 into dhcp01 (ssh yourname@dhcp01-yourname)
 Install dhcp
 sudo yum install dhcp
@@ -151,7 +151,7 @@ Release current DHCP and renew it
 ipconfig /release
 ipconfig /renew
 Linux File Permissions Assignment
-Key:
+# Key:
 To create user:
 useradd username
 To add a password:
@@ -180,7 +180,7 @@ edit the /etc/ssh/ssdh_config file (vim /etc/ssh/sshd_config)
 find "#PermitRootLogin yes" under "#Authentication", change it to "PermitRootLogin no" by removing the comment and changing yes to no
 save and exit
 start the SSH process by using command: systemctl restart sshd
-	LAB 05
+# 	LAB 05
 OU structure creation
 Under Active Directory Users and Computers go to yourname.local, right click, select New -> Organizational Unit
 Create one called SYS255
