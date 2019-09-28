@@ -151,7 +151,7 @@ Release current DHCP and renew it
 ipconfig /release
 ipconfig /renew
 Linux File Permissions Assignment
-# Key:
+## Key:
 To create user:
 useradd username
 To add a password:
@@ -174,7 +174,7 @@ create users alice, bob, and charlie
 bob should be in marketing and accounting group
 alice should be in management and accounting group
 charlie should not be in any group
-Securing SSH Assignment
+## Securing SSH Assignment
 How to disable root login of Linux machine:
 edit the /etc/ssh/ssdh_config file (vim /etc/ssh/sshd_config)
 find "#PermitRootLogin yes" under "#Authentication", change it to "PermitRootLogin no" by removing the comment and changing yes to no
