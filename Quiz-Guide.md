@@ -1,4 +1,6 @@
 # LAB 01
+***
+
 To add the firewall (fw01):
 Open Actions > Edit settings > Set the adapters to the correct LAN and WAN
 Assign the first network adapter to WAN, second network adapter to LAN-yourname
@@ -192,3 +194,5 @@ Select SYS255 OU and create a new group policy called sys255-desktop the right c
 Add the custom desktop group and  domain computers to the security filter and remove authenticated users
 Domain Computers -> Delegation->Advanced(Uncheck Apply Group Policy, Select Deny)
 Select edit on the sys255-desktop policy
+
+***
