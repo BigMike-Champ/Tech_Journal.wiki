@@ -1,6 +1,6 @@
 In this lab we learned about Microsoft Windows Server Core Machine and how we can administer it remotely with the command line. We added it to our domain and then used the command line to set the IP, hostname, netmask, gateway, dns. We also created a security group. We also downloaded the RSAT to our AD in order to allow us more effective use of the FS machine. WE also proceeded to map the S: drive to the shared group of Sales to ensure only our created user of Alice could access it.
 The steps taken were:
-1. Create & Link a new GPO
+1. Create & Link a new [[GPO]]
 * Open the Group Policy Management Application
 * In the Group Policy Management Console, Right Click and Select “Create a GPO in this domain, and Link it here”
 2. Configure GPO Settings
