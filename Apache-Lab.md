@@ -1,0 +1,3 @@
+In this lab, we had to join our WEB01 box to the Active Directory which was important to allow the Windows accounts that I have on the Directory to be able to access the WEB box as well as have a home directory on it. To do this I used the yum cammand to install the needed capabilities. "sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+" Afterwards we then used the command "realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+realm list" to actually join the domain, this allowed us to go and access the Web box with our network accounts, such as Alice. 
