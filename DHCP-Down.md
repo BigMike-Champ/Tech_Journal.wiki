@@ -1,0 +1,2 @@
+To configure the Windows [[DHCP]] Server I had to do a long a tedious process:
+The first step was to go into my AD and install the DHCP for the FS01 server and the DHCP management feature to Active Directory server. Then I had to authorize the installation which caused me some problems because it would not allow the authorization to work. Then I went in and managed the DHCP and set up a [[Scope]]. Then I wound up taking the wks01 and setting to to get Ip from the FS box within the [[Scope]]. I also had to remember to enable the scope to permit itself to give out leases.  
