@@ -1,0 +1,1 @@
+The Scope is the range of IP's that is available to be assigned through DHCP to the machines within a domain. 
