@@ -1,0 +1,12 @@
+In this lab we were setting up an environment that had a windows box, active directory box, and a remote management box currently. The windows box is running windows 10, the Active directory box is running windows active directory core, while the management box is using the server with GUI. All this is behind a firewall box running pfsense on it.
+# Firewall
+To start we set up the firewall and to do so we first cable the adapters so that the first adapter goes to WAN and the second goes to LAN. In the firewall we used Em0 as the WAN and the Em1 as LAN. Em0 is set as my IP with an UPSTREAM Gateway as 10.0.17.2 as and the Lan is set to be 10.0.5.2 and is not using DHCP from this firewall and we do not revert to HTTP or use IPv6 for either WAN or LAN. We then to test our setup went and pinged the google.com. We then go to set up the WKS to finish the setup.
+# Windows Workstation
+We start by cabling the Network Adapter to be connected to the LAN I then created a named admin and then proceed to turn all privacy settings off. I then went into settings and set the internet connection to have a static IP address of 10.0.5.100, netmask of 255.255.255.0 and a gateway and DNS of 10.0.5.2(this is the fw01 LAN). Then I gave it the hostname of wks01-michael. I then opened chrome and navigated to the firewall LAN logged in with admin/pfsense. I set the firewall to have the name fw01-michael, the domain with michael.local, the DNS Server as 8.8.8.8, I unchecked block RFC1918 Private Networks and the changed the password.
+# AD01- Server Core 
+Next I moved to the Active Directory I cabled it to be on the LAN and then when I went in I set a new password and then proceeded to "sconfig" and set the box to have an IP as 10.0.5.5, have a Netmask of 255.255.255.0, to have a Gateway of 10.0.5.2, and a DNS of 10.0.5.2, and the windows update to be Manual and the computer name to be ad01-michael. I then invoked powershell by typing in powershell. Then I used the command
+## Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+## Install-ADDSForest -DomainName michael.local
+I then went back to the windows workstation and joined it to the domain.
+# MGMT01
+This is the server2019 with the GUI first I cable it to the LAN as I did with all the others.
