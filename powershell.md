@@ -1,0 +1,2 @@
+Powershell is a task based command line shell along with a scripting language that allows for more effective system administration. This allows for a user to automate tasks and services on windows devices and infrastructure. It was built on the .Net framework. The structure of commands is  
+## Verb --> Noun
