@@ -1,0 +1,1 @@
+From what I can tell about this is that it applies to the concept of a DMZ in regards to Network configuration, security and infrastructure. It is usually called the Upstream Router and it is where the router that is attached to the network routes its traffic to then go out into the greater web. It is usually on the other side of the DMZ on a network Perimeter. 
