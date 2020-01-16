@@ -9,4 +9,17 @@ Next I moved to the Active Directory I cabled it to be on the LAN and then when 
 ## Install-ADDSForest -DomainName michael.local
 I then went back to the windows workstation and joined it to the domain.
 # MGMT01
-This is the server2019 with the GUI first I cable it to the LAN as I did with all the others.
+This is the server 2019 with the GUI first I cable it to the LAN as I did with all the others. I went into command prompt and used the sconfig command and assigned the the box the IP address of 10.0.5.10 the gateway to be 10.0.5.2 the DNS to be 10.0.5.5 and the hostname to be mgmt01-michael. I then joined the domain by going into the settings computer properties and then adding the box to the domain I then rebooted and logged in as a domain user and not a local user. I then went to features and downloaded 
+* Remote Server Administration Tools
+* Role administration Tools
+* AD DS and AD LDS Tools
+* DHCP Server Tools
+* DNS Server Tools
+* File Services Tools
+Then at the Top left I added ad01 as a managed server.
+# Domain Users
+I then went into Active directory users and made a user account and a Domain Admin account
+# DNS
+I went into DNS and made a zone for the 10.0.5 network by going into DNS Manager and then opened the domain, forward lookup zones. then made a new one.
+I then created an A and PTR record in reverse lookup zones for fw01 and ad01 and mgmt01.
+ 
