@@ -1,4 +1,4 @@
-In this lab, I went into my environment on Vspheer in order to set up a system to manage the finer points of the LAN that I am working in. To do this we used a service known as [SNMP]. This stands for Simple Network Management Protocol and it is running on AD01, MGMT01, Web01 and NM01. Ad01 is still the windows core, MGMT01 is windows as well with the GUI, Web01 is running CentOS and so is NM01. The firewall is still running pfsense.
+In this lab, I went into my environment on Vspheer in order to set up a system to manage the finer points of the LAN that I am working in. To do this we used a service known as [[SNMP]]. This stands for Simple Network Management Protocol and it is running on AD01, MGMT01, Web01 and NM01. Ad01 is still the windows core, MGMT01 is windows as well with the GUI, Web01 is running CentOS and so is NM01. The firewall is still running pfsense.
 # Setup
 First I went and networked web01 with an IP of 10.0.5.200 and gave it a hostname using nmtui command interface and tool.
 Using the commands adduser, passwd, and sudo -aG wheel and add a named sudo user called "mciahel"
@@ -8,7 +8,7 @@ To enable the SNMP service over the pfsense firewall, I went into my WKS01 box a
 * I enabled it
 * Set the location to Lakeside
 * The contact as my name
-* The community string as SYS265
+* The [[community string]] as SYS265
 * I also bound to the LAN interface.
 * I then restarted the SNMP service 
 # NMON01
@@ -27,7 +27,7 @@ I then added the port 161/udp through
 # AD01 SNMP Service
 To enable the services on AD01 I went to the MGMT and enabled on the server features at top left.
 And then enable SNMP tools on the MGMT servers by using the enable features and selecting it through MGMT
-To enable the remote management I used the command
+To enable the [[remote management]] I used the command
 ## New-PSSession -ComputerName ad01-michael
 I then used the command
 ## Set-NetFireallRule -DisplayGroup *Remote Event Log Management* -Enabled True
