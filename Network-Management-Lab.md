@@ -10,7 +10,7 @@ To enable the SNMP service over the pfsense firewall, I went into my WKS01 box a
 * The contact as my name
 * The [[community string]] as SYS265
 * I also bound to the LAN interface.
-* I then restarted the SNMP service 
+* I then restarted the SNMP service with the command systemctl restart snmpd.service
 # NMON01
 I then went to my CENTOS 7 Box called nmon 01 cabled it to the LAN, and did the config using nmtui again with the IP this time being 10.0.5.11. I then also created the DNS records for this box and used the same commands as before I then went into the config file at "/etc/ssh/sshd_config" and changed the PermitRootLogin.
 I then went and used the command sudo yum install net-snmnp-utils.
