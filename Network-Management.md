@@ -54,3 +54,10 @@ Next use the command **mysql -u root -p [database name] < cacti.sql** to import 
 **firewall-cmd --reload**
 21. Go to thw WKS01 and then navigate to http://Your-Server-IP/cacti begin the install.
 22. Install settings as needed.
+# Install Thold Plugin
+1. move to the cacti plugins folder.
+on my system it was **/usr/share/cacti/plugins**
+and then you download the thoold data via the command
+**git clone -b master https://github.com/Cacti/plugin_thold.git**
+Then I renamed the file in order to deploy it via the command **mv plugin_thold thold**
+Then you go to the login in the web browser, go to settings, plugins and then enable the plugin.
