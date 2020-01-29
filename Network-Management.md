@@ -54,10 +54,46 @@ Next use the command **mysql -u root -p [database name] < cacti.sql** to import 
 **firewall-cmd --reload**
 21. Go to thw WKS01 and then navigate to http://Your-Server-IP/cacti begin the install.
 22. Install settings as needed.
+# Setup the email Capabilities
+1. First enable 3rd party connections on email
+2. Yum install ssmtp to install the ssmtp service
+3. edit the conf file via sudo vi /etc/ssmtp/ssmtp.conf
+* root=email sent to
+* mailhub=smtp.gmail.com:587
+* FromLineOverride=YES
+* AuthUser=email sent to
+* AuthPass=email password
+* UseTLS=YES
+* UseSTARTTLS
+4. To test use the command **echo "test" | ssmtp [useremail]** and the email should appear
+5. Login to Cacti
+6. Got to Configuration/Settings/Mail/Reporting/DNS
+7. In this tab you change settings as follows:
+* Notify Primary Admin of Issues - Yes
+* Test Email - An email address to test if the Cacti email feature is working.
+* Mail Services - SMTP
+* Ping Mail Server - No
+* From Email Address - Your Gmail address
+* From Name - A name or a description.
+* Word Wrap - 120
+8. Next you go to the SMTP option area
+* SMTP Hostname - smtp.gmail.com
+* SMTP Port - 587
+* SMTP Username - The username of the e-mail account that will send Cacti notifications.
+* SMTP Password - The password of the e-mail account that will send Cacti notifications.
+* SMTP Security - TLS
+* SMTP Timeout - 10
+9. To test you should click on the "Send a test email"
+10. Back on the Cacti Dashboard go to Config menu and select users option 
+11. Configure Admin User email address
+12. Set the email address as the email you want the notifications sent to
+ 
 # Install Thold Plugin
-1. move to the cacti plugins folder.
+1. Move to the cacti plugins folder.
 on my system it was **/usr/share/cacti/plugins**
-and then you download the thoold data via the command
-**git clone -b master https://github.com/Cacti/plugin_thold.git**
-Then I renamed the file in order to deploy it via the command **mv plugin_thold thold**
+2. Download the thold data via the command **git clone -b master https://github.com/Cacti/plugin_thold/archive/v1.0.6.tar.gz**
+3. Use command **tar -zxvf v1.0.6.tar.gz**
+4. Renamed the file in order to deploy it via the command **mv plugin_thold thold**
 Then you go to the login in the web browser, go to settings, plugins and then enable the plugin.
+# Set up Cacti Email Notifications
+1. Go to Config/Settings/
