@@ -1,7 +1,7 @@
 This is the process for setting up the Network Management service Cacti.
 1. The first step is to disable the SE linux  service. This is done by in sudo level privilege editing the file located at **/etc/sysconfig/selinux** and changing the value from SELINUX=enforcing to SELINUX=disabled. Reboot the system after saving. 
 2. Then you should download the EPEL repository via the command **rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm**
-3. Then  follw that up with the remi repository via the command
+3. Then follow that up with the remi repository via the command
 **wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm** I did this in the home directory. I then installed it via the command **rpm -Uvh remi-release-7.rpm**. To check my yum repositories to ensure everything I need is here sof far I used the command **yum repolist**.
 4. Next we install Apache with the commands **yum install httpd htpd-devel** followed by **systemctl start httpd**
 5. Next we install the SNMP tool using the command **yum install net-snmp net-snmp-utils net-snmp-libs rrdtool** and **systemctl start snmpd**
@@ -95,5 +95,6 @@ on my system it was **/usr/share/cacti/plugins**
 3. Use command **tar -zxvf v1.0.6.tar.gz**
 4. Renamed the file in order to deploy it via the command **mv plugin_thold thold**
 Then you go to the login in the web browser, go to settings, plugins and then enable the plugin.
+May have to install, uninstall and reinstall through 
 # Set up Cacti Email Notifications
 1. Go to Config/Settings/
