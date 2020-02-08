@@ -1,0 +1,1 @@
+The Red Hat Enterprise Linux web console is an open source project called Cockpit that provides a user-friendly web interface allowing for the remote administration of servers. I want to become more versatile with this tool in order to ensure I am familiar with more administrative abilities of Centos Linux. 
