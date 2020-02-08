@@ -1,0 +1,1 @@
+The firewalld daemon manages groups of rules using entities called “zones”. Zones are basically sets of rules dictating what traffic should be allowed depending on the level of trust you have in the networks your computer is connected to. I want to learn more about this due to the usability to network administration it appears to have. 
