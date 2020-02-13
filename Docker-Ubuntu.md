@@ -6,7 +6,13 @@ and then you have to go to the config file via
 * **sudo vi /etc/cloud/cloud.cfg**
 and then adding the line **preserve_hostname : true** and to check run the commands **sudo reboot** and **hostname**. 
 Then to set the static IP then you would go to the file **/etc/netplan/50-cloud-init.yaml** and add the static IP data as follows for my system:
-* (Insert here)
+* ethernets:
+* ens160:
+* dhcp4: no
+* addresses: [10.0.5.12/24]
+* gateway4: 10.0.5.2
+* nameservers:
+* addresses: [10.0.5.5]
 Then I went to the DNS management on MGMT01-michael and added the PTR records and the A records. Then I added a sudo user on Ubuntu via the commands
 1. adduser "username"
 2. Then enter the password and any other data you desire to add. 
@@ -15,4 +21,14 @@ To secure SSH you go into the file /etc/ssh/sshd_config and change the line
 **PermitRootLogin yes** to **PermitRootLogin no**
 then change **Allowusers** line to have your username. 
 # Docker Install
-
+1. Update packages with sudo apt update
+2. Install prerequisites 
+**sudo apt install apt-transport-https ca-certificates curl software-properties-common**
+3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+5. sudo apt update
+6. apt-cache policy docker-ce
+7.
+8.
+9.
+10.
