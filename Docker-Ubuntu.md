@@ -28,7 +28,11 @@ then change **Allowusers** line to have your username.
 4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
 5. sudo apt update
 6. apt-cache policy docker-ce
-7.
-8.
-9.
-10.
+7. sudo apt install docker-ce
+## Add user to group
+1. sudo usermod -aG docker ${USER}
+# Network Docker
+Use the command
+**sudo ufw allow 32768/tcp**
+# Wordpress via Docker
+First we have to make and maneuver to a new directory (for me I called it wordpress) and the maneuver into that new directory.  
