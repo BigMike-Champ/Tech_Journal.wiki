@@ -35,5 +35,37 @@ then change **Allowusers** line to have your username.
 Use the command
 **sudo ufw allow 32768/tcp**
 # Wordpress via Docker
-First we have to make and maneuver to a new directory (for me I called it wordpress) and the maneuver into that new directory.  
-https://docs.docker.com/compose/wordpress/
+First we have to make and maneuver to a new directory (for me I called it WordPress and the maneuver into that new directory. Then make a file with the command
+**touch docker-compose.yml**
+and then input the following data:
+* version: '3.3'
+
+* services:
+*    db:
+*      image: mysql:5.7
+*      volumes:
+*        - db_data:/var/lib/mysql
+*      restart: always
+*      environment:
+*        MYSQL_ROOT_PASSWORD: somewordpress
+*        MYSQL_DATABASE: wordpress
+*        MYSQL_USER: wordpress
+*        MYSQL_PASSWORD: wordpress
+
+*    wordpress:
+*      depends_on:
+*        - db
+*      image: wordpress:latest
+*      ports:
+*        - "8000:80"
+*      restart: always
+*      environment:
+*        WORDPRESS_DB_HOST: db:3306
+*        WORDPRESS_DB_USER: wordpress
+*        WORDPRESS_DB_PASSWORD: wordpress
+*        WORDPRESS_DB_NAME: wordpress
+* volumes:
+*     db_data: {}
+
+Run the command to build it via the command **docker-compose up -d** 
+Then You just have to build you WordPress Page.
