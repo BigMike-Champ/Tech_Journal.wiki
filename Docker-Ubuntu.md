@@ -36,3 +36,4 @@ Use the command
 **sudo ufw allow 32768/tcp**
 # Wordpress via Docker
 First we have to make and maneuver to a new directory (for me I called it wordpress) and the maneuver into that new directory.  
+https://docs.docker.com/compose/wordpress/
