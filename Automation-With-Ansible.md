@@ -34,7 +34,7 @@ Using the following command I could do linux OS commands through ansible and get
 In the inventory.txt file I then am able to go and add tags to certain users and then proceed to only apply commands to those users via inputting "[tag]" above those users. In my ase with the tag [webmin] it worked out as:
 * ansible webmin -m ping -i inventory.txt
 
-# Ansible Galaxy
+# [[Ansible Galaxy]]
 Ansible-galaxy is like dockerhub in that it has a lot of ansible services and scripts in it that we can set up.  I installed a webmin and a Prometheus service on ansible2 and 1, repsectively. 
 
 ## WebMin
