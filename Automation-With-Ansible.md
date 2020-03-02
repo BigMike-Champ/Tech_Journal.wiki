@@ -39,7 +39,7 @@ Ansible-galaxy is like dockerhub in that it has a lot of ansible services and sc
 
 ## WebMin
 
-First I Installed the service and made a [[YAML]] file called "webmin.yml" which is included on my github, which is the service configurations and playbook.
+First I Installed the service and made a [[YAML]] file called "webmin.yml" which is included on my github, which is the service configurations and playbook. [here](https://github.com/BigMike-Champ/Tech_Journal/tree/master/AnsibleConf/webmin)
 I then ran the playbook with the command:
 * ansible-galaxy install install semuadmin.webmin -p roles/
 * ansible-playbook -i inventory.txt roles/webmin.yml
@@ -51,7 +51,7 @@ For prometheus I downloaded the package prometheus from [here](https://galaxy.an
 I used the command 
 * ansible-galaxy install lrk.prometheus -p roles/
 
-I then made another YAML file called prometheus.yml and added the configs to that as well. This service is a network monitor software and I ran the playbook after configuring it and connected via the search in MGMT01-michael chrome http://ansible1-michael.michael.local:9090 and then it connected to the interface.
+I then made another YAML file called prometheus.yml(located [here](https://github.com/BigMike-Champ/Tech_Journal/tree/master/AnsibleConf/prometheus) and added the configs to that as well. This service is a network monitor software and I ran the playbook after configuring it and connected via the search in MGMT01-michael chrome http://ansible1-michael.michael.local:9090 and then it connected to the interface.
 
 # Windows Automation
 I installed a script onto MGMT01-michael in order to test if windows was able to use ansible for MGMT01-michael
@@ -62,10 +62,10 @@ Then as admin Powershell ran the script and allowed for me to test the connectio
 * Unblock-File .\ansible.ps1
 * .\ansible.ps1 -Verbose
 
-Then on controller-michael I went back into the inventory.txt file and added a group [windows] and then MGMT01-michael under it with a tag [windows:vars] with several lines underneath it. located here[]Then using the command:
+Then on controller-michael I went back into the inventory.txt file and added a group [windows] and then MGMT01-michael under it with a tag [windows:vars] with several lines underneath it, Located [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/AnsibleConf/inventory.txt) Then using the command:
 * ansible windows -i inventory.txt -m win_ping --ask-pass
 Logging in with the credentials of the account on MGMT01 box(michael.verdi-adm) It ran and returned if it saw the MGMT01-michael box.
-Then we used win_chocolatey to do remote deployment on the MGMT01-,michael box this was done by making a file in the roles folder called windows_software.yml and then adding the desired parameters to it. located here[]
+Then we used win_chocolatey to do remote deployment on the MGMT01-michael box this was done by making a file in the roles folder called windows_software.yml and then adding the desired parameters to it. [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/AnsibleConf/windows/windows_software.yml)
 
 Then I deployed the playbook via the command
 * ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass
