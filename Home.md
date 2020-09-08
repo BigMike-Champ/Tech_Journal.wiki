@@ -4,6 +4,8 @@
 
 * [[SYS255 Fall 2019]]
 * [[SYS265 Spring 2020]]
+* [[Fall 2020 Net Design]]
+* [[Fall 2020 Eth Hack]]
 
 ***
 # Topics
