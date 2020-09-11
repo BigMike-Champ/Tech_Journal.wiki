@@ -1,3 +1,3 @@
 # Labs:
-* [[Assignment 1-2]]
-* [[Lab 2
+* [[Lab 1]]
+* [[Lab 2]]
