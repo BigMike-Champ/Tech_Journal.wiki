@@ -9,3 +9,4 @@
 * [[NESSUS]]
 * [[Metagoofil]]
 * [[DNSRECON]]
+* [[fping]]
