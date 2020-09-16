@@ -12,4 +12,4 @@ Issues:
 * If the scan is too big it will timeout the machine
 * The faster the scan the more info you can get
 
-Used [fping] in a previous lab.
+Used [[fping]] in a previous lab.
