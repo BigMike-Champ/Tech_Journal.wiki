@@ -17,5 +17,4 @@ The options I used here for scripts were
 * exploit
 * fuzzer
 
-##  of choices
-https://nmap.org/book/nse-usage.html
+Url of choices: https://nmap.org/book/nse-usage.html
