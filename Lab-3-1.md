@@ -1,4 +1,6 @@
-# In this lab we went and used NMAP scripts to do scans on our targets in order to obtain on possible and discovered vulnerabilities.
+#Lab 3-1 
+
+In this lab we went and used NMAP scripts to do scans on our targets in order to obtain on possible and discovered vulnerabilities.
 
 # The syntax used was:
 nmap --script=_(script wanted)_   _target_
