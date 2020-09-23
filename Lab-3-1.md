@@ -8,3 +8,7 @@ The options I used here for scripts were
 * auth
 * exploit
 * fuzzer
+
+# Tips:
+Not all scripts will work so try several
+More found here:https://nmap.org/book/nse-usage.html
