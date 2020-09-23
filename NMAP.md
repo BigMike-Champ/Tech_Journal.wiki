@@ -9,5 +9,13 @@ URL OF GUIDE: https://nmap.org/book/port-scanning-options.html
 * -O: operating system scan
 * -il: specify a target list file.
 ## Run a script
+nmap --script=_(script wanted)_   _target_
 
-nmap --script=
+The options I used here for scripts were
+* default
+* auth
+* exploit
+* fuzzer
+
+##  of choices
+https://nmap.org/book/nse-usage.html
