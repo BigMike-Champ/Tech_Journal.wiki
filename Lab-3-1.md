@@ -1,4 +1,4 @@
-#Lab 3-1 
+# Lab 3-1 
 
 In this lab we went and used NMAP scripts to do scans on our targets in order to obtain on possible and discovered vulnerabilities.
 
