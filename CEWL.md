@@ -1,3 +1,4 @@
 We used cewl to pull words from a site to then use to generate passwords to guess.
 
-syntax cewl OPTIONS Output_file URL
+## Syntax 
+* cewl OPTIONS Output_file URL
