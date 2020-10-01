@@ -13,3 +13,7 @@
 * [[Metagoofil]]
 * [[DNSRECON]]
 * [[fping]]
+* [[CEWL]]
+* [[rsmangler]]
+* [[medusa]]
+* [[hydra]]
