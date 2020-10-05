@@ -5,6 +5,7 @@
 * [[Lab 3-2]]
 * [[Lab 3-3]]
 * [[Lab 4-1E]]
+* [[Lab 5-1E]]
 
 # Tools
 * [[Theharvester]]
