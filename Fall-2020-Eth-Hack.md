@@ -18,3 +18,4 @@
 * [[rsmangler]]
 * [[medusa]]
 * [[hydra]]
+* [[metasploit]]
