@@ -4,7 +4,7 @@
 * Set up port addresses
 * The routes
 * and the inside and outside interface
-* [[5-1]]
+* [[Lab 5-1]]
 
 ## CReate the address pool
 * ip nat pool [name] [public ip] [public ip end range] netmask [255.0.0.0]
