@@ -14,3 +14,8 @@
 
 ##Assign to an interface
 * R1(config)#ip nat inside source list [#] pool [name] overload
+
+
+##Simulation mode and filters
+
+Push the simulation mode button to see the packet go through the network and you can filter for different specific packet types.
