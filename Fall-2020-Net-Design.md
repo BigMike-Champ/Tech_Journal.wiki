@@ -12,4 +12,6 @@ Welcome to the Net-Design wiki!
 
 * [[Lab 5-3]]
 
+* [[Lab 7-1(Net)]]
+
 * [[Cisco Commands]]
