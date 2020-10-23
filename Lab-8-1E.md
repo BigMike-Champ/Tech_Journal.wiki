@@ -1,0 +1,1 @@
+Her we used * [[john the ripper]] to unsalt and crack /etc/passwd entries from a target system.
