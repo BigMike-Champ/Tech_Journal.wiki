@@ -6,6 +6,8 @@
 * [[Lab 3-3]]
 * [[Lab 4-1E]]
 * [[Lab 5-1E]]
+* [[Lab 8-1E]]
+
 
 # Tools
 * [[Theharvester]]
@@ -19,3 +21,4 @@
 * [[medusa]]
 * [[hydra]]
 * [[metasploit]]
+* [[john the ripper]]
