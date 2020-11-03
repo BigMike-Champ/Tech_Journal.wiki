@@ -7,6 +7,7 @@
 * [[Lab 4-1E]]
 * [[Lab 5-1E]]
 * [[Lab 8-1E]]
+* [[Lab 9-1E]]
 
 
 # Tools
