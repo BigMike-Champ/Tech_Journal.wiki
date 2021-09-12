@@ -38,7 +38,7 @@ A series of questions will be prompted for you to answer, the answeres I put in 
 
 3. Open the /etc/sshd/sshd_config file
 
-`sudo vim /etc/sshs/sshd_config`
+`sudo vim /etc/ssh/sshd_config`
 
 4. Uncomment the following:
 
