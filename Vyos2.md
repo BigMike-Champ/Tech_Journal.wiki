@@ -76,7 +76,7 @@ set nat destination rule 20 inbound-interface 'eth0'
 set nat destination rule 20 protocol 'tcp'
 set nat destination rule 20 translation address '10.0.5.100'
 ```
-To set a HTTP rule for Vyos1
+To set a HTTP rule for Vyos2
 
 ```
 set nat destination rule 10 description 'Port Forwarding HTTP from WAN to Web01'
