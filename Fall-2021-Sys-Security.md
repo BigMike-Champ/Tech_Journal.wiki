@@ -1,2 +1,2 @@
 # Systems Security Labs
-[[Network redundancy]]
+* Lab 1: [[Network redundancy]]
