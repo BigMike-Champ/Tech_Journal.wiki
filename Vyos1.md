@@ -88,3 +88,5 @@ set nat destination rule 10 translation address '10.0.5.100'
 
 Set an SSH listener:
 `set service ssh listen-address '10.0.5.1'`
+
+Config File Here: [Vyos1](here)
