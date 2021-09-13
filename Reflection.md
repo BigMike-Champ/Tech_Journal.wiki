@@ -31,5 +31,5 @@
 I found it interesting using the MFA because I found that sometimes if I had multiple accounts set up to use it on the same Centos box it would not work and would loop, or that I had to redo the setup for different accounts which was fun.
 
 ## Issues:
-My Main issues were trying to remember a lot of commands, making typos in the redundancy setup so Id have to redo it and the fact vyos decided it did not want to let connections from Wan to Lan go through for about 24 hours.
+My Main issues were trying to remember a lot of commands, making typos in the redundancy setup so I would have to go and redo it. This caused some connectivity issues at first but after fixing them and rebooting the systems it worked again. One annoying fact was that at the end vyos decided it did not want to let connections from Wan to Lan go through for about 24 hours but it decided to work again after a bit after a few reboots.
 
