@@ -83,7 +83,6 @@ then reboot
 
 ## Config Files
 
-Keepalivd here [test](here)
-HAProxy here [test](here)
-00-install-config.yaml here [test](here)
-
+* Keepalivd: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export/keepalived.conf.ha1)
+* HAProxy: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export/haproxy.cfg.ha1)
+* 00-install-config.yaml: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export/00-installer-config.yaml.ha1)
