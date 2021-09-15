@@ -1,4 +1,4 @@
-[[Vyos 1-Web]]
-[[Vyos 2-Web]]
-[[Ha1]]
-[[Ha2]]
+* [[Vyos 1-Web]]
+* [[Vyos 2-Web]]
+* [[Ha1]]
+* [[Ha2]]
