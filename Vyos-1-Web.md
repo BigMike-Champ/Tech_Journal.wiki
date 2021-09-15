@@ -17,11 +17,11 @@ set high-availability vrrp group SEC440-OPT vrid '70'
 ```
 
 I also had to allow DNS to work through the new interface so I added an allow from and a listen address.
-'''
+```
 set service dns allow-from 10.0.6.0/24
 set service dns listen-address 10.0.6.1
 set service dns listen-address 10.0.6.3
-'''
+```
 
 ## NAT rules:
 I had to change the Nat forwarding rule to point to the HAproxy virtual Ip instead of web01.
