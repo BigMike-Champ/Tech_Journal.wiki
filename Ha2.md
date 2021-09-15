@@ -83,7 +83,7 @@ then reboot
 
 ## Config Files
 
-* Keepalivd: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export/keepalived.conf.ha1)
-* HAProxy: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export/haproxy.cfg.ha1)
+* Keepalivd: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export2/keepalived.conf.ha2)
+* HAProxy: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export2/haproxy.cfg.ha2)
 * 00-install-config.yaml: [here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/export2/00-installer-config.yaml.ha2)
 
