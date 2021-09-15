@@ -1,6 +1,30 @@
+
 # Vyos Web Configurations
 
-## NAT rule:
+## New Networking Interfaces:
+The commands as follows were utilized to set up the OPT interface and allow for a virtual address in order for the redundancy to apply to OPT network assets.
+```
+set interfaces ethernet eth2 address '10.0.6.2/24'
+set interfaces ethernet eth0 description 'OPT'
+```
+To set up  the vrrp on the new interface.
+```
+set high-availability vrrp group wangroup13 interface 'eth0'
+set high-availability vrrp group wangroup13 preempt-delay '10'
+set high-availability vrrp group wangroup13 priority '100'
+set high-availability vrrp group wangroup13 virtual-address '10.0.6.3/24'
+set high-availability vrrp group wangroup13 vrid '70'
+```
 
+I also had to allow DNS to work through the new interface so I added an allow from and a listen address.
+'''
+set service dns allow-from 10.0.6.0/24
+set service dns listen-address 10.0.6.2
+set service dns listen-address 10.0.6.3
+'''
 
-## VRRP/Interface:
+## NAT rules:
+I had to change the Nat forwarding rule to point to the HAproxy virtual Ip instead of web01.
+
+```
+set nat destination rule 20 translation address 10.0.6.12
