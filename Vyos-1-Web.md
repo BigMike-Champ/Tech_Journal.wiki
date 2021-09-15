@@ -29,3 +29,6 @@ I had to change the Nat forwarding rule to point to the HAproxy virtual Ip inste
 ```
 set nat destination rule 20 translation address 10.0.6.12
 ```
+
+## Configuration:
+* [Here](https://github.com/BigMike-Champ/Tech_Journal/blob/master/Lab2-Vyos/vyos1.config.txt.2)
