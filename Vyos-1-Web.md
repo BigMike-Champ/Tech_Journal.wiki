@@ -9,7 +9,7 @@ set interfaces ethernet eth2 description 'OPT'
 ```
 To set up  the vrrp on the new interface.
 ```
-set high-availability vrrp group SEC440-OPT interface 'eth0'
+set high-availability vrrp group SEC440-OPT interface 'eth2'
 set high-availability vrrp group SEC440-OPT preempt-delay '10'
 set high-availability vrrp group SEC440-OPT priority '100'
 set high-availability vrrp group SEC440-OPT virtual-address '10.0.6.3/24'
