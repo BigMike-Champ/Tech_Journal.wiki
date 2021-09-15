@@ -72,7 +72,7 @@ network:
           Addresses: [10.0.6.10/24]
           Gateway: 10.0.6.3
           Nameservers:
-             Addresses: [10.0.6.2]
+             Addresses: [10.0.6.3]
 Version: 2
 ```
  Replace the values with your desired values and then reboot and the system should be applied
