@@ -6,3 +6,4 @@
 * [[DB3]]
 * [[Redundant Webapp]]
 * [[Lab 4 Reflection]]
+https://www.vultr.com/docs/configure-mysql-group-replication-on-ubuntu-20-04
