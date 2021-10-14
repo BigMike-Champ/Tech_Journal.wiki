@@ -5,6 +5,7 @@ Installed on the boxes of DB1, DB2 and DB3:
 ## Install MySQL
 
 First Install MYSQL Server
+
 ```sudo apt install Mysql-server```
 
 Next secure the installation by running the following command and answering the prompts as desired.
