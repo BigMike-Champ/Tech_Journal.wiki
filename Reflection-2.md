@@ -1,4 +1,4 @@
-# Lab 1 Reflection:
+# Lab 2 Reflection:
 ## Timeline:
 
 ### 9/13
