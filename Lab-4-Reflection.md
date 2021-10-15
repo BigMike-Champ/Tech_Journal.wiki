@@ -17,8 +17,13 @@
 * Finally got the Replication to work
 * Setup and Configured Keepalived on DB boxes
 * Started to work on setting up redundant wordpress.
+### 10/15
+* Got wordpress setup
 
 
 ## Interesting Things:
 
 ## Issues:
+
+
+## Availability and Redundancy Security Reflection
