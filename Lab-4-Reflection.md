@@ -26,4 +26,17 @@
 ## Issues:
 
 
-## Availability and Redundancy Security Reflection
+## Availability and Redundancy Security Reflection:
+Here are 3 problems in the architecture:
+
+1. HTTP traffic is not encrypted or secured
+
+Solution: Implement a Self Signed Cert to protect the traffic. This will utilize and allow for the Usage of Https between communications to the internal web pages and deployments.
+
+2. No filters on content coming through to the webpages currently. This opens up the services to attacks and remote code executions.
+
+Solution: Implement Query Filters for the databases and for input into the forms and webpoages.
+
+3. 
+
+Solution:
