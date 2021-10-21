@@ -7,7 +7,6 @@
 * [[Fall 2020 Net Design]]
 * [[Fall 2020 Eth Hack]]
 * [[Fall 2021 Sys Security]]
-* [[Fall 2021 FOR240]]
 * [[Fall 2021 ELK]]
 
 ***
