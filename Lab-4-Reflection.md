@@ -19,10 +19,10 @@
 * Started to work on setting up redundant wordpress.
 ### 10/15
 * Got wordpress setup
+### 10/22
+* Fixed and connected Wordpress
 
 
 ## Interesting Things:
-
-## Issues:
-
+The concept of having the database being redundant and not linking wordpress in any other way was interesting to me. However the issue I found was with getting the two to communicate and that required some research into SELINUX.
 
