@@ -3,3 +3,6 @@
 * Lab 2: [[Web and Proxy Redundancy]]
 * Lab 3: [Ransomware](https://github.com/BigMike-Champ/SEC440-Ransomware)
 * Lab 4: [[DB and Web App Redundancy]]
+* Lab 5: [[Wireguard Lab]]
+* Lab 6: [[Network Privacy Project]]
+* VM Cleanup- [[Removal of VM's]]
