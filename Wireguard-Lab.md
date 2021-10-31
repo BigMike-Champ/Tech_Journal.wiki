@@ -1,1 +1,81 @@
-m
+# Wireguard Lab
+
+# AWS Console
+
+
+
+
+# Wire guard Installation
+
+* Install run to get the wireguard package
+
+```sudo apt-get install wireguard```
+
+# Key Pair Creation
+
+* Run on both Boxes
+```
+sudo -i 
+cd /etc/wireguard
+mask 077: wg genkey | tee privatekey | wg pubkey > publickey
+```
+
+# Setting up the Interface
+
+## LAN
+
+Run the following commands 
+
+```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.2/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+
+Then
+```
+wg set wg0 peer (aws01 public key) allowed-ips
+10.0.101.1/32 endpoint ec2-3-88-197-168.compute-1.amazonaws.com:51900
+```
+## AWS
+
+Run the following commands on the  AWS Box to setup the interface
+ ```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.1/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+
+The run the commands
+```
+wg set wg0 peer (xubuntu-lan public key) allowed-ips
+10.0.101.2/32 endpoint 10.0.5.6:51900
+```
+Then run 
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+```
+Add the following lines to the wg0.conf file
+```
+Address = [IP]
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
+ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
+ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
+
+```
+
+The restart the interface 
+```
+wg-quick down wg0
+wg-quick up wg0
+```
+
+
+
+[Configs](https://github.com/BigMike-Champ/Tech_Journal/tree/master/Wireguard%20Confs)
