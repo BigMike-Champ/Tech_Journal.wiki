@@ -1,9 +1,14 @@
 # Wireguard Lab
 
 # AWS Console
+ To setup the AWS instance use the following steps:
 
-
-
+* Access the AWS console
+* Select Launch an EC2 instance
+* Select the t2.micro tier instance
+* Select the ubuntu 20.04
+* Add a custom tcp port to the security group allowing access to ICMP and 5900/UDP
+* Create a custom key pair and download it
 
 # Wire guard Installation
 
