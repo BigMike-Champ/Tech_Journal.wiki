@@ -36,9 +36,31 @@ ip link set wg0 up
 
 Then
 ```
-wg set wg0 peer (aws01 public key) allowed-ips
-10.0.101.1/32 endpoint ec2-3-88-197-168.compute-1.amazonaws.com:51900
+wg set wg0 peer (AWS Machine public key) allowed-ips
+10.0.101.1/32 endpoint [Amazon hostname]:51900
 ```
+
+Run the following command to save the file
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.con
+```
+
+Add the following lines to the wg0.conf file
+```
+Address = [Assigned IP]
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
+ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
+ACCEPT; iptables -t nat -D POSTROUTING -o eth160 -j MASQUERADE
+```
+Then run the following command to forward connections when wanted
+
+```
+sysctl -w net.ipv4.ip_forward=1
+sysctl -p
+```
+
 ## AWS
 
 Run the following commands on the  AWS Box to setup the interface
