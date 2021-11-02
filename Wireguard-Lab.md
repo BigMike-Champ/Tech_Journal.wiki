@@ -106,3 +106,9 @@ wg-quick up wg0
 
 
 [Configs](https://github.com/BigMike-Champ/Tech_Journal/tree/master/Wireguard%20Confs)
+
+
+
+
+# REFLECTION:
+An interesting part of this lab was the ability to link a LAN box to a remote AWS deployment and how this required minimal steps for effective integration into the environment. I could see this being applied more widely as the remote period continues and as security is increased for cloud deployments. 
