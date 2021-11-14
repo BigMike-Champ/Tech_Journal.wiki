@@ -5,4 +5,5 @@
 * Lab 4: [[DB and Web App Redundancy]]
 * Lab 5: [[Wireguard Lab]]
 * Lab 6: [[Network Privacy Project]]
+* Lab 6: [[Federated Identity Lab]]
 * VM Cleanup- [[Removal of VM's]]
