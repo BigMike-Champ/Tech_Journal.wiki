@@ -8,6 +8,7 @@
 * [[Fall 2020 Eth Hack]]
 * [[Fall 2021 Sys Security]]
 * [[Fall 2021 ELK]]
+* [[Fall 2021 Cloud Admin]]
 
 ***
 # Topics
