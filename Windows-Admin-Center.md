@@ -21,6 +21,10 @@ To access the service I navigated from xubuntu-Lan web browser to `https://<ip-o
 
 To allow AD and DNS access I went into the WAC settings and then Extensions and installed the AD and DNS extensions then connected to the MGMT box with my domain admin account and was able to access the AD and DNS data. 
 
+## Allowing remote PowerShell on MGMT
+
+When I clicked on remote PowerShell it gave me a prompt and allowed me to remotely enable remote PowerShell access from the WAC. 
+
 ## Allowing Remote PowerShell and Remote Desktop
 
 The first step that I had in this was to go to the Workstation and allow "Remote Desktop", "Remote Desktop (Websocket)", "Windows Remote Management" and "Windows Remote Management (Compatibility)" through the firewall as well as starting these services and making them start automatically through the services application. After that I was able to log in utilizing these respective sidebar selections and with an adm account login. 
