@@ -8,3 +8,4 @@
 * Lab 6: [[Federated Identity Lab]]
 * VM Cleanup- [[Removal of VM's]]
 * Kerberos- [[Kerberos Deep-Dive]]
+* WAC Lab- [[Windows Admin Center]]
