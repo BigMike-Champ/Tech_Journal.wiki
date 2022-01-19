@@ -9,6 +9,7 @@
 * [[Fall 2021 Sys Security]]
 * [[Fall 2021 ELK]]
 * [[Fall 2021 Cloud Admin]]
+* [[Spring 2022 SYS350]]
 
 ***
 # Topics
