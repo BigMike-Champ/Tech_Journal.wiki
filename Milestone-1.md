@@ -42,8 +42,30 @@ Here we will discuss the deployment of two VM's, a PFsense firewall/gateway and 
 
 ### Pfsense
 
-To setup up the pfsense vm first we click *Create/Register VM*. The VM is located on 
+To setup up the pfsense vm first we click *Create/Register VM*. The VM for this lab was given the following specs:
+* ESXI 6.5 Compatibility
+* OS of Other freebsd(64 bit)
+* Datastore2 Location
+* 2GB of Ram
+* Disk Thin Provisioning
+
+In terms of networking the machine due to it being the edge device it was provided with two Network Cards(NICS):
+* One was on the VM Network
+* The second was on the 350-Internal network
+
+Then the CD rom for Pfsense is applied and the installation is run. The box is rebooted and then the disk is removed by disconnecting the CD drive. Then a snapshot was made to allow for emergency rollbacks.
+
+The box is then able to start to be configured and IP have to be assigned for both of the interfaces. This is done by hitting 2 and assigning IPs:
+* WAN IP address
+* WAN Gateway
+* LAN IP of 10.0..17.24
+* LAN DNS OFF for this milestone
+
+Then after the MGMT box is setup you can go in and assign a hostname, domain, DNS Server for the WAN, and Unblock RFC1918 Networks because we are within the proivate lab network still. Also provide a secure ADMIN passwords. 
+
+(Image) 
 
 ### xubuntu
 
 ## Reflection
+
