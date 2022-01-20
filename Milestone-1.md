@@ -71,11 +71,19 @@ The box is then able to start to be configured and IP have to be assigned for bo
 
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%201/Pfsense%20config.PNG)
 
-Then after the MGMT box is setup you can go in and assign a hostname, domain, DNS Server for the WAN, and Unblock RFC1918 Networks because we are within the proivate lab network still. Also provide a secure ADMIN passwords. 
+Then after the MGMT box is setup you can go in and assign a hostname, domain, DNS Server for the WAN, and Unblock RFC1918 Networks because we are within the private lab network still. Also provide a secure ADMIN passwords. 
 
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%201/Gui%20Pfsesne.PNG)
 
 ### xubuntu
 
+Xubuntu is follow the same process for PFsense VM creation followed by the basic installation and then network as you would any other Linux box.
+The values used for this milestone are as follows:
+* 5GB ram
+* 2 CPUs
+* 30 GB Thin Disk HDD
+
+
 ## Reflection
+
 
