@@ -4,16 +4,45 @@ To setup an ESXI system and deploy a number of operational VM's to the environme
 
 ## ESXI Configuration
 
+To start we had to access the SuperMicro by going to https://super-ipmi10.cyber.local. The next step was to mount the vmware images for installation by going to Virtual Media->choosing the device and image and then going into Bios by clicking "F11" and selecting the **UEFI Virtual** CD-ROM drive and boot into the installer.
+
+(Image)
+
+The VMWare installer will appear and as you go through it the following should be noted.
+* No partitions are claimed if there are any
+* The smaller of the two disks is the one we want to operate on
+* The root password has to be strong
+
+After all the choices are made and then the virtual media in the virtual storage window should be removed at this point 
+
+(Images)
+
+After a quick reboot then the Networking will have to be done for the server. an IPV4, gateway, DNS and a DNS Suffix will be assigned. These then should be saved and the machine restarted. This will allow setup of the esxi and use of it. via https://super[x].cyber.local 
 
 ## Datastore Configuration
 
+First is to make a new VMFS and name is whatever you want for this lab it was called Datastore2-super10. Next go into the new datastore and make a folder called **ISO's** and in the folder upload the base ISO images for your vm's. For the purposes of this milestone we used pfsense and xubuntu. After it is uploaded then the images will appear in the created folder.
+
+(Image)
 
 ## VSwitch/Internal Network Configuration
+
+First click on the Networking bar in the Navigator.
+
+(Image)
+
+The click on *Virtual Switches* and **Add Standard Virtual Switch** and provide a name and MTU value. For this milestone the Name is **350-Internal** and MTU is 1500. Then to add a port group go to Port Groups and Add Port Group. We crate one called **350-Internal** on our **350-Internal** VSwitch.
+
+(Image)
 
 
 ## VM Installation
 
+Here we will discuss the deployment of two VM's, a PFsense firewall/gateway and an Xubuntu "Management" Box.
+
 ### Pfsense
+
+To setup up the pfsense vm first we click *Create/Register VM*. The VM is located on 
 
 ### xubuntu
 
