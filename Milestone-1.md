@@ -86,4 +86,8 @@ The values used for this milestone are as follows:
 
 ## Reflection
 
+Throughout this milestone the one thing I had trouble with was just the nitty gritty details of some of the steps. When I say this I mean just the order of like, taking out a an ISO from a deployed vm or installation after a reboot and not before, whenever I did it before I would have an issue of being unable to use the command line. Another trouble I had was just managing the different components that had to come together to deploy different services and integrate them together. However despite this I would say it was interesting to finally see the backend of the environment and how it operates for the service I have used for classes.
 
+In regards of tips I would there were two major issues:
+1. Double check settings and understand them before deploying
+2. Be patient as some of these services take a while to deploy or operate. 
