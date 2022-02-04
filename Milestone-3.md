@@ -1,17 +1,20 @@
 ## Objectives:
 
+## ADD DNS Entries
+
+## Install DHCP
 
 
-## DNS record Creation:
+## Create Virtual Appliances
 
+## Edit 350 Internal settings
 
+## Create Nested 
 
+## Create Template
 
-## AutoStart:
+## Deploy from template
 
-
-
-## Pull ESXI Image:
-
+## View Tasks
 
 ## Reflection:
