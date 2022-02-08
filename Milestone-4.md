@@ -16,6 +16,11 @@ pip3 install pyvmomi
 pip3 install pyvim
 ```
 
+Then we installed visual studio code:
+```
+sudo snap install code --classic
+```
+
 ## Process
 
 
