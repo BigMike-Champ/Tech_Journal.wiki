@@ -72,6 +72,7 @@ Then you commit and they are uploaded to github!
     print(data)
 ```
 This piece of code is the piece that retrieves the credentials for the connection from the json file. It essentially opens the Json file with read permissions and then Loads the data located within the file for the use of the program. These can then be called by there key names for the copnenction login.
+
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/JSOn.PNG)
  
 ## VM data listing:
