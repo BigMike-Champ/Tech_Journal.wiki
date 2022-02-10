@@ -48,6 +48,20 @@ Next you go to Package Manager and search available packages for "vmware" and hi
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/PackInstall.PNG)
 
 
+
+## Pushing from VScode:
+First you make the changes and add the changes to staged changes. This is done by hitting the plus in the top left. This stages the changes to be pushed
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/img1%20stage.PNG)
+
+Then if you hit the check it lets you commit the changes. These can then be pushed afterwards by syncing changes
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/Stage.PNG)
+
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/Sync.PNG)
+
+Then you commit and they are uploaded to github!
+
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/Pushed.PNG)
+
 # Code Breakdown
 
 ## Json Retrieval:
@@ -107,12 +121,13 @@ This code here utilizes the session key to get the current session information. 
 
 ## Issues
 
-My main issues were just in my inexperience with this package. I had my main trouble in getting the JSON file read as the formatting kept being an issue everytime I tried to get it to work. Also getting and figuring out what info/attributes needed to be read had to 
+My main issues were just in my inexperience with this package. I had my main trouble in getting the JSON file read as the formatting kept being an issue every time I tried to get it to work. Also getting and figuring out what info/attributes needed to be read had to be the most challenging. However once I was able to figure out what these were and the syntax it was pretty smooth sailing from that point on. The rabbit hole I went down was trying to figure out the proper way to stop the program from just listing every single name of the VM's and allow me to list only filtered ones, as this required significant cobweb removal from my brain in terms of conditionals in python.
 
 
 ## Source:
-https://www.vcloudnine.de/first-steps-with-python-and-pyvmomi-vsphere-sdk-for-python/
-https://github.com/vmware/pyvmomi-community-samples/tree/master/samples
-https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/
-https://programtalk.com/python-examples/pyVmomi.vim.Network/
-https://graspingtech.com/install-vmware-tools-on-pfsense/
+- https://www.vcloudnine.de/first-steps-with-python-and-pyvmomi-vsphere-sdk-for-python/
+- https://github.com/vmware/pyvmomi-community-samples/tree/master/samples
+- https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/
+- https://programtalk.com/python-examples/pyVmomi.vim.Network/
+- https://graspingtech.com/install-vmware-tools-on-pfsense/
+- https://www.geeksforgeeks.org/read-json-file-using-python/
