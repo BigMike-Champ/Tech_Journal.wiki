@@ -35,3 +35,4 @@ https://www.vcloudnine.de/first-steps-with-python-and-pyvmomi-vsphere-sdk-for-py
 https://github.com/vmware/pyvmomi-community-samples/tree/master/samples
 https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/
 https://programtalk.com/python-examples/pyVmomi.vim.Network/
+https://graspingtech.com/install-vmware-tools-on-pfsense/
