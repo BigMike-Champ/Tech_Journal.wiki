@@ -41,28 +41,73 @@ The next thing was figuring out how to list all the VM information that I wanted
 
 To end my testing I had to install VMWare Tools onto my pfsense box. This was done by first going to the webgui to configure and logging in.
 
-(Image)
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/Manager.PNG)
 
-Next you go to Package Manager and search available packages for "vmware" and hit the install button on Open-VM-Tools.
+Next you go to Package Manager and search available packages for "vmware" and hit the install button on Open-VM-Tools. Then we wait for the installation to finish and then the tools should be installed!
 
-(Image)
-
-Then we wait for the installation to finish and then the tools should be installed!
-
-(Image)
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/PackInstall.PNG)
 
 
 # Code Breakdown
 
-## Json Retrieval
+## Json Retrieval:
 
-## VM data listing
+```
+ with open('/home/champuser/Desktop/Tech_Journal/SYS350/Milestone4/config.json', 'r') as jsonfile:
+        data = json.load(jsonfile)
+    print(data)
+```
+This piece of code is the piece that retrieves the credentials for the connection from the json file. It essentially opens the Json file with read permissions and then Loads the data located within the file for the use of the program. These can then be called by there key names for the copnenction login.
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%204%20Images/JSOn.PNG)
+ 
+## VM data listing:
 
-## Session Data
+```
+si.RetrieveContent()
+    datacenter = si.content.rootFolder.childEntity[0]
+    vms = datacenter.vmFolder.childEntity
+    vm_name=input("Enter a VM name: ")
+    for i in vms:
+        if vm_name in str(i.name):
+            time.sleep(2)
+            print(str(i.name) + "- It is there")
+            print(i.guest.guestState + "- Powerstate")
+            print(i.config.hardware.numCPU, "- CPUS")
+            GB = (i.config.hardware.memoryMB/1000)
+            print( GB , "- Memory in GB")
+            print(i.summary.guest.ipAddress , "- IP")
+            print("__________________")
+        elif len(vm_name) == 0:
+                opt4()
+    Disconnect(si)
+```
 
+For this code its a little bit more complicated. Overall the code first get the child entity from the connected server(datacenter) of vmfolder.childentity, or the vms. It then checks to see if the inputted string is in the list's name variable for the machines. If it is present then the VMs information shall be retrieved with the attribute names. These names are:
+- Name
+- guestState
+- config.hardware.numCPU
+- config.hardware.memoryMB
+- summary.guest.ipAddress(only work if vmware tools is installed) 
+
+This code can be modified by removing the if statement and it will print all the information of all the VM's.
+
+## Session Data:
+
+```
+ for session in si.content.sessionManager.sessionList:
+        if session.key == si.content.sessionManager.currentSession.key:
+            print(
+                "Current Domain and User={0.userName}, |"
+                "IP Address={0.ipAddress} |".format(session),
+                "Vcenter=", vc
+                )
+    Disconnect(si)
+```
+This code here utilizes the session key to get the current session information. It takes the current session key and compares it to the list of sessions that are open and checks for the session key. Once it finds that information it carves out the IP, Domain and user from the list and the Vcenter data from the Json file.  
 
 ## Issues
 
+My main issues were just in my inexperience with this package. I had my main trouble in getting the JSON file read as the formatting kept being an issue everytime I tried to get it to work. Also getting and figuring out what info/attributes needed to be read had to 
 
 
 ## Source:
