@@ -1,1 +1,19 @@
-https://support.zadarastorage.com/hc/en-us/articles/213024986-How-to-Mount-a-SMB-Share-in-Ubuntu
+## Milestone 6
+
+### SMB Share
+
+
+
+### NFS Share
+
+
+
+### Roles
+
+
+
+## Reflection
+
+
+Sources:
+* https://support.zadarastorage.com/hc/en-us/articles/213024986-How-to-Mount-a-SMB-Share-in-Ubuntu
