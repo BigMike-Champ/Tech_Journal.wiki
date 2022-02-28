@@ -82,6 +82,13 @@ Then you can do this to set different permissions for the Alice account or the B
 - Select cloned role 
 - edit 
 - Save
+- Select folder to apply to
+- Go to permissions
+- Select Role
+- Change role
+- Propagate
+- Apply
+
 
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/Milestone%206/role%20edit.PNG)
 
