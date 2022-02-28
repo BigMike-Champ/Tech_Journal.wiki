@@ -1,5 +1,9 @@
 ## Milestone 6
  
+## Summary
+
+This lab was about adding an NFS datastore and integrating it into our environments. 
+
 ### SMB Share
 
 The way I connected to my SMB shared folder was by using the CIFS utility to mount it to my xubuntu drive. The following commands were utilized:
