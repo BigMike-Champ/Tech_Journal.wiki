@@ -5,3 +5,4 @@
 * [[Milestone 3]]
 * [[Milestone 4]]
 * [[Milestone 6]]
+* [[Milestone 7]]
