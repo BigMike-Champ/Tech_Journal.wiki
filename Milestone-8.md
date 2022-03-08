@@ -124,13 +124,58 @@ openstack --insecure image list
 ![image](https://user-images.githubusercontent.com/54716786/157288953-ef2d6915-ecae-4c26-8eb4-48020483c43e.png)
 
 
+To manage images through the dashboard:
+
+Admin - Compute Images and then Create the image
+![image](https://user-images.githubusercontent.com/54716786/157312986-52bc7632-b42e-4763-88a7-982562a0be2a.png)
+![image](https://user-images.githubusercontent.com/54716786/157313183-fe66957c-5e7c-4090-9e9c-fd9e73082aad.png)
+
+You can see the images in the Database
+![image](https://user-images.githubusercontent.com/54716786/157313488-fc202175-8a3c-4ccb-8cfe-d8bb4b56af68.png)
+
+To make a flavor in command line
+```
+openstack --insecure flavor create --ram 1024 --disk 10 --vcpus 1 myflavor
+```
+![image](https://user-images.githubusercontent.com/54716786/157314095-8bdad2f7-8a33-4903-afb4-72e7e533d1df.png)
+
+To list flavors
+```
+ openstack --insecure flavor list
+```
+![image](https://user-images.githubusercontent.com/54716786/157314194-524e3201-a336-4784-8564-7c4db5a6ee99.png)
+
+To manage Flavors in the dashboard:
+Admin -> Compute -> Flavors 
+![image](https://user-images.githubusercontent.com/54716786/157314289-243ad4d5-f8f7-4db5-be90-a63cb7059e06.png)
+
+![image](https://user-images.githubusercontent.com/54716786/157314456-3af79a99-1f75-4fc4-bae5-07de3a62d959.png)
+
 
 ### Tutorial 6:
 
+
+
+
 ### Tutorial 7:
+
+
+
+
 
 ### Tutorial 8:
 
+
+
+
+
 ### Tutorial 9:
 
+
+
+
+
 ### Tutorial 12:
+
+
+
