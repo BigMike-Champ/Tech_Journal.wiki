@@ -154,18 +154,265 @@ Admin -> Compute -> Flavors
 
 ### Tutorial 6:
 
+To create a Domain in the CLI:
+![image](https://user-images.githubusercontent.com/54716786/157339532-7aecf7be-0322-4288-a969-97d53b35aeb1.png)
+
+To list domains through the CLI:
+![image](https://user-images.githubusercontent.com/54716786/157339868-6f198c17-5164-4160-9227-1c27d1276a8e.png)
+
+To create a User to manage Identities
+```
+openstack --insecure user create --domain mydomain --password admin admin
+openstack --insecure role add --domain mydomain --user-domain mydomain --user admin admin
+
+```
+![image](https://user-images.githubusercontent.com/54716786/157343902-7f6b91e7-9e79-41cb-9a96-1fd0c1e3cef1.png)
+ To enable Multidomain support
+```
+sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF
+
+OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = True
+
+EOF
+
+sudo snap restart microstack.horizon-uwsgi
+```
+![image](https://user-images.githubusercontent.com/54716786/157344535-5e42fbcd-61ff-401a-a489-56919f2af677.png)
 
 
+Manage roles:
+```
+openstack --insecure role create _member_
+```
+![image](https://user-images.githubusercontent.com/54716786/157344734-5acfc6b5-848b-4329-bdce-8b10ae34e2c2.png)
+
+```
+openstack --insecure role list
+```
+![image](https://user-images.githubusercontent.com/54716786/157344757-b0f1745e-5ddf-4b0f-99cc-6a5334d50b11.png)
+
+
+Manage Projects:
+
+Creation:
+```
+openstack --insecure project create --domain mydomain myproject
+```
+![image](https://user-images.githubusercontent.com/54716786/157345395-b9a37747-2785-4020-a385-bc010d21a38a.png)
+
+List them all:
+'''
+openstack --insecure project list --domain mydomain
+'''
+![image](https://user-images.githubusercontent.com/54716786/157345441-43e6f180-2747-40ab-b47c-09d901402325.png)
+
+In gui:
+Go to Identity -> Projects and click the Create Project
+
+
+Manage Users and Groups:
+
+To create a User
+
+```
+openstack --insecure user create --domain mydomain --password mypassword myuser
+```
+![image](https://user-images.githubusercontent.com/54716786/157345767-189d7ccf-cb8f-48dd-9e0c-c087700666cb.png)
+
+```
+openstack --insecure user list --domain mydomain
+```
+![image](https://user-images.githubusercontent.com/54716786/157345841-038945b7-2b29-4d8d-97f9-17acc8a9a662.png)
+
+
+Create a group:
+
+```
+openstack --insecure group create --domain mydomain mygroup
+```
+![image](https://user-images.githubusercontent.com/54716786/157346133-9fd99b2d-c727-42ca-827d-afaece190419.png)
+
+
+List the groups:
+
+```
+openstack --insecure group list --domain mydomain
+```
+![image](https://user-images.githubusercontent.com/54716786/157346260-fef954dc-57c7-4d75-813d-30eaaafb6710.png)
+
+
+For GUI:
+Identity -> Users and click the Create User/Create Group
+
+Manage Membership:
+
+Add a user to a group:
+```
+openstack --insecure group add user --group-domain mydomain --user-domain mydomain mygroup myuser
+```
+
+Add a member role to the group:
+```
+openstack --insecure role add --project myproject --project-domain mydomain --group mygroup member
+```
+![image](https://user-images.githubusercontent.com/54716786/157347253-94f7546b-7d7d-4e06-8b51-f84056b36b61.png)
+
+
+
+IN GUI:
+Identity -> Groups -> Actions -> Groupname -> Manage members -> Add users/Groups -> 
+
+
+
+Admin Setup:
+
+```
+openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member
+
+openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin
+```
+![image](https://user-images.githubusercontent.com/54716786/157348681-21acd51e-11fe-41b8-8463-739b5676e3fb.png)
+
+(Provess of Admin)
+
+
+Run as Admin/mydomain not full admin:
+![image](https://user-images.githubusercontent.com/54716786/157348994-9f737948-585a-4b02-9f74-12ed26dbd6fe.png)
 
 ### Tutorial 7:
 
+Switching to another user account:
 
+Switch after downloading RC file
+```
+source ~/Downloads/myproject-openrc.sh
+```
+
+Get Global images:
+![image](https://user-images.githubusercontent.com/54716786/157351338-f1466a89-9d13-4f86-bd73-cd54c8b4eab9.png)
+
+Cant see private images
+
+
+Making a keypair
+```
+openstack --insecure keypair create --private-key ~/Downloads/mykeypair.pem --type ssh mykeypair
+```
+
+![image](https://user-images.githubusercontent.com/54716786/157351532-1ecd1984-8cb6-4ace-9b52-3b1b791eae62.png)
+
+Listing Keypairs:
+![image](https://user-images.githubusercontent.com/54716786/157351604-35966522-9779-4bb0-95de-432f30114a3e.png)
+
+GUI:
+Project -> Compute -> Key Pairs -> make Key Pair
 
 
 
 ### Tutorial 8:
 
+Look at topology got o:
+Project -> Network -> Network Topology
 
+![image](https://user-images.githubusercontent.com/54716786/157351803-ff2b9608-31db-42ba-8126-91b337553422.png)
+
+Create a Network:
+```
+openstack --insecure network create mynetwork
+```
+![image](https://user-images.githubusercontent.com/54716786/157352014-76abc7c9-1591-42ad-8e14-1eb929c1ef3d.png)
+
+List them:
+
+![image](https://user-images.githubusercontent.com/54716786/157352043-3c564b84-e16f-4148-bfb6-80f881878dd6.png)
+
+Create a subnet:
+```
+openstack --insecure subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet
+```
+![image](https://user-images.githubusercontent.com/54716786/157352210-6f1078c2-d961-48c7-bdcf-de6e08dbb21a.png)
+
+List subnets:
+```
+openstack --insecure subnet list
+```
+![image](https://user-images.githubusercontent.com/54716786/157352254-bdaa972e-92ac-47b9-95cd-c17337eda389.png)
+
+Create router:
+```
+openstack --insecure router create myrouter
+```
+![image](https://user-images.githubusercontent.com/54716786/157352487-05a8a0c4-8115-4d8d-9e09-bab2b5a35b6c.png)
+ 
+List routers
+
+![image](https://user-images.githubusercontent.com/54716786/157353193-5e60edfa-21cb-4e34-bc41-3aaa7d9e954c.png)
+
+Set External Network Gateway:
+```
+openstack --insecure router set --external-gateway external myrouter
+```
+
+Attach router to subnet:
+```
+openstack --insecure router add subnet myrouter mysubnet
+```
+![image](https://user-images.githubusercontent.com/54716786/157353957-618207a2-bfed-4420-b75c-2a78eb73326e.png)
+
+Gui:
+Project -> Network -> Routers -> Create Router
+Interfaces -> Add Interface -> Attach
+
+
+Manage Floating IP's
+
+Allocation:
+```
+openstack --insecure floating ip create external
+```
+![image](https://user-images.githubusercontent.com/54716786/157353887-94cee140-90ea-4759-b596-97551d4c0e0e.png)
+
+List:
+```
+openstack --insecure floating ip list
+```
+![image](https://user-images.githubusercontent.com/54716786/157353935-f29436af-a123-4e19-bc2f-8b7460f79b34.png)
+
+
+IN GUI:
+
+Project -> Network -> Floating IPs and click the Allocate IP to Project button on the right
+
+Security Groups:
+
+Create:
+```
+openstack --insecure security group create mysecuritygroup
+```
+![image](https://user-images.githubusercontent.com/54716786/157354199-d9cad8b3-c46c-40f5-809b-871ccaf26b84.png)
+
+List:
+```
+openstack --insecure security group list
+```
+![image](https://user-images.githubusercontent.com/54716786/157354258-cc915b9a-be62-47aa-8e7e-634ebe86f3c8.png)
+
+Add rule:
+```
+openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup
+```
+![image](https://user-images.githubusercontent.com/54716786/157354302-36e96fd0-26cc-4a2e-a79f-e2ad3b902971.png)
+
+List rule:
+```
+openstack --insecure security group rule list mysecuritygroup
+```
+![image](https://user-images.githubusercontent.com/54716786/157354429-c8c89665-2238-49f7-b384-8c021d3216af.png)
+
+
+IN GUI:
+
+Project -> Network -> Security Groups and click the Create Security Group button on the right:
 
 
 
