@@ -15,7 +15,7 @@ First command run to list all launched instances was the following
 ```
 microstack.openstack server list --all-projects
 ```
-(image)
+![image](https://user-images.githubusercontent.com/54716786/157537357-c4467049-af33-478d-ad21-4ffbdf34f4aa.png)
 
 
 Next we interacted with the MYsql database:
@@ -29,14 +29,15 @@ To connect and show databases:
 sudo microstack.mysql -u root -p
 mysql> show databases;
 ```
-(inage)
+![image](https://user-images.githubusercontent.com/54716786/157537531-bbbaf517-28ab-46c1-9993-80cdad67ee1f.png)
+
+![image](https://user-images.githubusercontent.com/54716786/157537396-d1d4fdee-2e56-448b-b9c4-edbec06db891.png)
 
 The following command allows us to interact with the Message Queue service
 ```
 sudo microstack.rabbitmqctl list_queues
 ```
-![image](https://user-images.githubusercontent.com/54716786/157277157-0596330f-0035-4c59-9fbd-cb0ac75688f7.png)
-
+!![image](https://user-images.githubusercontent.com/54716786/157537461-753a9009-8c1c-4b72-8502-61276fa819d9.png)
 To Log into the Dashboard follow [[Milestone 7]]
 ![image](https://user-images.githubusercontent.com/54716786/157277548-4a73099c-d289-4f43-9a1a-7c18a1d28367.png)
 
