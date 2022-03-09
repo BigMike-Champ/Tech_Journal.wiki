@@ -418,11 +418,103 @@ Project -> Network -> Security Groups and click the Create Security Group button
 
 ### Tutorial 9:
 
+To log in with different credentials on CLI
+```
+source ~/Downloads/myproject-openrc.sh
+
+```
+
+![image](https://user-images.githubusercontent.com/54716786/157496791-1a528d69-4faf-44ea-a8c2-dc943f1b39cc.png)
+
+To launch an instance
+```
+openstack --insecure server create --flavor myflavor --image 20.04 --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance
+```
+![image](https://user-images.githubusercontent.com/54716786/157497401-b544b5de-3bb1-41e6-9e83-8a4dca60624c.png)
+
+To list instances
+
+![image](https://user-images.githubusercontent.com/54716786/157497733-94e0d96d-7a6b-454d-8488-235d2915fd42.png)
 
 
+Floating IP:
+
+To associate a floating IP
+```
+IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')
+openstack --insecure server add floating ip myinstance-1 $IP
+```
+![image](https://user-images.githubusercontent.com/54716786/157502754-9e58b3ae-2add-4861-bf2c-1dcb4cd88cb9.png)
+
+Attaching a security group:
+
+Set the permissions for the keypair:
+```
+chmod 0400 /home/guardian/Downloads/mykeypair.pem
+```
+
+To attempt to ssh
+```
+IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')
+ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP
+```
+
+To attach the security group
+```
+openstack --insecure server add security group myinstance-1 mysecuritygroup
+```
+
+
+Accessing an instance:
+
+```
+ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP
+```
+![image](https://user-images.githubusercontent.com/54716786/157504073-10ac22c4-22e9-42a0-828f-02b119b5845d.png)
+Ctrl + D to close connection
+
+Delete instance:
+```
+openstack --insecure server delete myinstance-2
+```
+![image](https://user-images.githubusercontent.com/54716786/157504850-5db391e7-0fa5-4f2b-bf20-7e720dde9f86.png)
 
 
 ### Tutorial 12:
+Tear down our microstack environment
+
+Stopping Microstack
+```
+sudo snap stop microstack
+
+```
+
+Starting microstack:
+```
+sudo snap start microstack
+```
+
+Enabling:
+```
+sudo snap enable microstack
+```
+Disabling:
+```
+sudo snap disable microstack
+```
+
+Purge:
+```
+sudo snap remove --purge microstack
+```
 
 
-
+Uninstall:
+```
+sudo snap stop microstack
+sudo snap remove --purge microstack
+sudo snap remove --purge openstackclients
+rm -rf ~/snap/microstack/
+rm -rf ~/snap/openstackclients/
+sudo reboot
+```
