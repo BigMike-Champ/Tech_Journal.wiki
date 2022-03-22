@@ -12,6 +12,9 @@ Then the following command was used to generate a password for the admin account
 sudo snap get microstack config.credentials.keystone-password
 ```
 Then after navigating to the ip of https://10.20.20.1 we are able to login and then change the admin password by going to the admin button in the top left and then settings, Change Password. 
+Change the password then run
+
+```source ~/Downloads/openrc.sh```
 
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/SEC350-Images/7.png)
 
