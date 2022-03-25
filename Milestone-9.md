@@ -54,3 +54,11 @@ Uncomment the following line:
 
 
 ## Create a new Security Group for sys350 that allows inbound SSH, ICMP and RDP.
+
+## Make an Instance:
+Cirros:
+
+
+
+Bullseye
+![image](https://user-images.githubusercontent.com/54716786/160213675-4bc97d0c-125e-47f7-8054-2b459210b4b8.png)
