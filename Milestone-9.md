@@ -150,9 +150,14 @@ openstack --insecure server add floating ip bullseye $IP
 openstack --insecure server add security group bullseye sys350securitygroup
 ```
 
-Since we used the same floating ip if we delete the known hosts file we wil be able to go in and ssh in:
+Since we used the same floating ip if we delete the known hosts file we will be able to go in and ssh in:
 
 ```
 ssh debian@10.20.20.170 -i ~/Downloads/sys350.pem
 ```
 ![image](https://user-images.githubusercontent.com/54716786/160213675-4bc97d0c-125e-47f7-8054-2b459210b4b8.png)
+
+
+## Reflection:
+
+Openstack while free can at times not be free. The nature of it being free means that it does not have nearly the same resources dedicated to it which means that features and ease of use capabilities don't necessarily get the development time needed. The benefit that a product such as vcenter has is that it has a self sustaining team that can focus on issues around vcenter whereas an opensource software is reliant on when the develops can get around to it. Also die to the free nature it is not as likely to be compatible with all types of hardware or at least as many as vcenter. 
