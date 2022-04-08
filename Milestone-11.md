@@ -20,7 +20,7 @@ Follow the process located [here](https://github.com/BigMike-Champ/Tech_Journal/
 
 ![image](https://user-images.githubusercontent.com/54716786/162533735-69ba6d34-465f-46db-b044-e0bef9e06485.png)
 
-To access WAC you have to connect to your https://<ip>:6516. To update go to the server, extension then click on it and hit update.
+To access WAC you have to connect to your https://ip:6516. To update go to the server, extension then click on it and hit update.
 
 ## Creating VM's:
 
@@ -33,6 +33,8 @@ We created a Pfsense with the following specs:
 - Generation 1
 - 2 GB memory
 - Isolation mode Default
+
+To do this go to the Virtual Machines Extension, select Add, and choose your settings
 
 ![image](https://user-images.githubusercontent.com/54716786/162544952-d03f9718-0221-422e-b5a7-f6ae11f2888b.png)
 
