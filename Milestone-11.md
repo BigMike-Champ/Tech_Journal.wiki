@@ -4,22 +4,42 @@ We utilized the same ipmi box we used for the ESXI to install the datacenter iso
 
 ![image](https://user-images.githubusercontent.com/54716786/162533776-9299a7e5-0b32-4bcb-b69c-e9367c957b2f.png)
 
-After the disk is selected you have to delete all extra partitions then select Datacenter 2019 gui and then install s you would any other windows.
+After the disk is selected you have to delete all extra partitions then select Datacenter 2019 gui and then install as you would any other windows.
 
 ## Hyper V
 
+The first thing we do is enable Remote Server and then install Hyper-V tools by going to Roles and feature and installing Hyper-V on the server. Everything should be default except for Ethernet 8, Live Migrations should be checked. Finish the install and then let it install.
 
+![image](https://user-images.githubusercontent.com/54716786/162542456-7547dd98-9f44-4087-9d88-044278c3d2ce.png)
+
+After the setup, go to the Hyper-V Manager, right-click your server and then click Virtual Switch Manager. In the virtual switch manager, add a HyperV-WAN for the WAN network, and a LAN-Internal as the internal network.
+ 
 ## WAC
 
 Follow the process located [here](https://github.com/BigMike-Champ/Tech_Journal/wiki/Windows-Admin-Center#installing-wac)
 
 ![image](https://user-images.githubusercontent.com/54716786/162533735-69ba6d34-465f-46db-b044-e0bef9e06485.png)
 
+To access WAC you have to connect to your https://<ip>:6516. To update go to the server, extension then click on it and hit update.
+
 ## Creating VM's:
 
 ### PFsense:
 
+We created a Pfsense with the following specs:
 
+- Lan Interface
+- Wan Interface
+- Generation 1
+- 2 GB memory
+- Isolation mode Default
+
+![image](https://user-images.githubusercontent.com/54716786/162544952-d03f9718-0221-422e-b5a7-f6ae11f2888b.png)
+
+![image](https://user-images.githubusercontent.com/54716786/162544979-0b25290f-6858-4cc3-b220-705610b22fb5.png)
+
+
+After the initial setup I followed the same steps as [here](https://github.com/BigMike-Champ/Tech_Journal/wiki/Milestone-1#pfsense)
 
 ### Windows 11:
 
