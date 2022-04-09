@@ -70,3 +70,5 @@ and then you should have a fully networked Windows 11 Instance!
 
 ## Reflection
 
+Hyperv Was an interesting tool. It was relatively simple to setup and use however it also definitely appeared to not be as focused on vcenter however it was more fleshed out and complete than Openstack. 
+
