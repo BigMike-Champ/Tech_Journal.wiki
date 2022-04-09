@@ -51,4 +51,22 @@ After the initial setup I followed the same steps as [here](https://github.com/B
 I just replaces the Ip's with the Ips I used from previous labs as they were unnecessary and were free. 
 ### Windows 11:
 
+First we download the image for the Windows 11 VM(hyper-V). After that we extract the files then in UAC we click:
+- Add
+- Import
+- Select folder where the VM is and has been extracted
+- Click Create a Unique ID and the Default location for a new location.
+
+![image](https://user-images.githubusercontent.com/54716786/162587136-189f0561-611a-4dd9-8502-935cb39b925d.png)
+
+After a bit the VM will load and then we will be able to set the following in the edit section:
+
+- Ram: 4GB
+- Network: LAN
+
+and then you should have a fully networked Windows 11 Instance!
+
+![image](https://user-images.githubusercontent.com/54716786/162587671-78bba808-d4fa-46f2-96b6-9161052f659c.png)
+
+## Reflection
 
