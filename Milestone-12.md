@@ -68,3 +68,4 @@ Making a Linked Clone:
 
 ## Summary:
 
+In this lab we used Hyper-V to make a few Linked Clones both in the powershell application and through the GUI.  What was interesting was that making the clones via the command line in powershell was much more flushed out than the PYvmomi command line. Also the Gui was not straight forward while the command line once the initial microsoft confusing documentation was figured out was much easier and efficient.  
